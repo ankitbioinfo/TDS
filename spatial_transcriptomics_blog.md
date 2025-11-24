@@ -1,4 +1,9 @@
-# A Practical Introduction to Spatial Transcriptomics: From Data to Insight
+# Introduction to Spatial Transcriptomics: From Data to Insight
+
+This is my first blog, inspired by young students who often ask how spatial transcriptomics differs from traditional sequencing-based approaches. Many students who are beginning their Master’s or PhD studies in Bioinformatics—especially those who entered the field in the post–Human Genome Project (HGP) era—have witnessed the evolution of bioinformatics from pure sequencing data, to matrix-based expression data, and now to high-resolution imaging-based spatial data.
+
+Sequencing data, which primarily comes from genomics workflows, focuses on mapping reads to a reference genome and performing analyses such as sequence quality control, SNP detection, haplotype reconstruction, and variant calling. These approaches enable large-scale studies like GWAS (Genome-Wide Association Studies), which identify genetic variants associated with quantitative traits or disease risk.
+
 
 Spatial transcriptomics is transforming how we understand tissue
 organization, cell--cell communication, and disease microenvironments by
